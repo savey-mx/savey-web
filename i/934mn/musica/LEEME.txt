@@ -1,0 +1,4 @@
+Aquí va la pista de fondo, con el nombre exacto:  foro.mp3
+
+Mientras no esté, el botón de música no aparece en la invitación:
+no sale un botón roto, simplemente no hay botón.

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<!-- Savey · folio 934MN · Foro Doctoral "Dra. Eloisa Iris Arreola Cruz" · paquete Plata -->
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<title>Foro Doctoral · 9 de enero de 2027</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0D2240">
+<meta property="og:title" content="Foro Doctoral «Dra. Eloisa Iris Arreola Cruz»">
+<meta property="og:description" content="Sábado 9 de enero de 2027, 9:00 a. m. Auditorio de la Universidad Anáhuac, Nicolás Romero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../motor/savey.css?v=4">
+<script>document.documentElement.className+=' js';</script>
+<style>
+/* 934MN · FORO DOCTORAL */
+:root{
+  --marino:#0D2240; --marino-os:#081832; --marino-cl:#1C3B63;
+  --oro:#C9A227; --oro-cl:#E0C473; --oro-os:#9C7C14;
+  --hueso:#FAF8F3; --blanco:#FFFFFF;
+  --tinta:#10203A; --suave:#69788F; --linea:rgba(13,34,64,.14);
+  --serif:'Playfair Display',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --rev-ease:cubic-bezier(.25,.65,.25,1); --rev-dur:.85s; --rev-dist:16px;
+  --lado:26px;
+}
+body{background:var(--hueso);color:var(--tinta);font-family:var(--sans);font-weight:300;
+  font-size:15px;line-height:1.72}
+::selection{background:var(--oro-cl);color:var(--marino)}
+.env{max-width:560px;margin:0 auto;padding-inline:var(--lado)}
+.et{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--oro-os);font-weight:500}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,7.2vw,37px);line-height:1.16;
+  letter-spacing:-.01em}
+section{padding:clamp(64px,13vw,88px) 0}
+.centro{text-align:center}
+
+/* Regla doble con rombo al centro: el adorno formal que se repite. */
+.regla{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto}
+.regla i{height:1px;width:min(72px,18vw);background:var(--oro);opacity:.75}
+.regla b{width:6px;height:6px;background:var(--oro);transform:rotate(45deg);display:block}
+
+/* Pantalla de apertura. Encima del #carga del motor (z-index 100): la
+   invitación carga detrás y el toque es lo que deja sonar la música. */
+#sobre{position:fixed;inset:0;z-index:300;background:var(--marino);color:var(--hueso);
+  display:grid;place-items:center;padding:30px;
+  transition:opacity .9s var(--rev-ease),transform .9s var(--rev-ease)}
+html:not(.js) #sobre{display:none}
+#sobre.fuera{opacity:0;transform:scale(1.04);pointer-events:none}
+body.con-sobre{overflow:hidden}
+.sobre-c{text-align:center;max-width:380px}
+.pre-et{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--oro-cl)}
+.abrir{display:block;margin:0 auto;padding:0;border:0;background:none;cursor:pointer;
+  color:inherit;font:inherit;width:100%}
+.pre-nombre{display:block;font-family:var(--serif);font-weight:400;
+  font-size:clamp(34px,9.6vw,46px);line-height:1.08;margin-top:22px}
+.pre-sub{display:block;font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(17px,4.6vw,21px);color:var(--oro-cl);margin-top:10px;line-height:1.3}
+.pre-fecha{display:block;font-size:11px;letter-spacing:.3em;color:rgba(250,248,243,.66);margin-top:20px}
+#sobre .regla{margin-top:26px}
+#sobre .regla i{background:var(--oro-cl);opacity:.5}
+#sobre .regla b{background:var(--oro-cl)}
+.rotulo{display:inline-block;margin-top:30px;padding:15px 34px;border:1px solid var(--oro);
+  color:var(--oro-cl);font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  animation:late 3s var(--rev-ease) infinite}
+@keyframes late{0%,100%{box-shadow:0 0 0 0 rgba(201,162,39,.5)}60%{box-shadow:0 0 0 9px rgba(201,162,39,0)}}
+.abrir:focus-visible .rotulo{outline:2px solid var(--oro-cl);outline-offset:3px}
+#sobre.fuera .rotulo{animation:none}
+@media (prefers-reduced-motion:reduce){.rotulo{animation:none}}
+
+/* Carga: la regla se dibuja de adentro hacia afuera */
+#carga{background:var(--marino)}
+.carga-c{text-align:center}
+.carga-c .barra{height:1px;width:200px;background:rgba(201,162,39,.2);position:relative;margin:0 auto}
+.carga-c .barra i{position:absolute;top:0;left:50%;height:100%;background:var(--oro);
+  width:calc(var(--progreso,0) * 100%);transform:translateX(-50%);transition:width .35s var(--rev-ease)}
+.carga-c span{display:block;margin-top:22px;font-size:10px;letter-spacing:.4em;
+  text-transform:uppercase;color:var(--oro-cl)}
+body.abierto .carga-c{opacity:0;transition:opacity .5s}
+
+/* Portada */
+.portada{background:var(--marino);color:var(--hueso);
+  padding:calc(78px + env(safe-area-inset-top,0px)) 0 clamp(62px,13vw,84px);
+  position:relative;overflow:hidden}
+.portada::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;
+  background:linear-gradient(90deg,var(--oro-os),var(--oro),var(--oro-cl),var(--oro),var(--oro-os))}
+.portada .et{color:var(--oro-cl);display:block;text-align:center;line-height:1.7}
+.titulo{font-family:var(--serif);font-weight:400;font-size:clamp(42px,12.6vw,66px);
+  line-height:1;text-align:center;margin-top:18px;letter-spacing:-.015em}
+.dedica{font-family:var(--serif);font-style:italic;font-size:clamp(19px,5.2vw,25px);
+  text-align:center;color:var(--oro-cl);margin-top:12px;line-height:1.3}
+.programa-de{text-align:center;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;
+  color:rgba(250,248,243,.72);margin-top:20px}
+.portada .regla{margin-top:28px}
+.portada .regla i{background:var(--oro-cl);opacity:.45}
+.portada .regla b{background:var(--oro-cl)}
+.fecha-grande{text-align:center;margin-top:28px}
+.fecha-grande b{font-family:var(--serif);font-weight:400;font-size:clamp(23px,6.2vw,29px);display:block}
+.fecha-grande span{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+  color:rgba(250,248,243,.6);margin-top:8px}
+:root{--h-desde:translateY(14px);--h-inicio:440ms;--h-paso:130ms;--h-dur:1s}
+
+/* Valores */
+.valores{background:var(--blanco);padding:clamp(44px,9vw,58px) 0}
+.valores p{font-family:var(--serif);font-size:clamp(20px,5.4vw,26px);line-height:1.42;
+  text-align:center;max-width:22ch;margin:0 auto;font-weight:400}
+.pilares{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:26px}
+.pilares span{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--marino-cl);
+  border:1px solid var(--linea);padding:8px 14px}
+
+/* Datos */
+.datos{display:grid;margin-top:30px}
+.dato{padding:20px 0;border-bottom:1px solid var(--linea);display:grid;
+  grid-template-columns:86px 1fr;gap:14px;align-items:baseline}
+.dato:first-child{border-top:1px solid var(--linea)}
+.dato .k{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro-os)}
+.dato b{font-family:var(--serif);font-weight:500;font-size:20px;display:block;line-height:1.26}
+.dato span{font-size:13.5px;color:var(--suave);display:block;margin-top:3px}
+@media (max-width:379px){.dato{grid-template-columns:1fr;gap:3px}}
+
+/* Botones */
+.bt-p{height:52px;padding:0 28px;border-radius:0;background:var(--marino);color:var(--hueso);
+  font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+  transition:background .4s}
+.bt-p:hover{background:var(--marino-cl)}
+.bt-s{height:50px;padding:0 22px;border-radius:0;border:1px solid var(--marino);
+  background:transparent;color:var(--marino);font-size:11.5px;letter-spacing:.14em;
+  text-transform:uppercase;font-weight:500;transition:background .4s,color .4s}
+.bt-s:hover{background:var(--marino);color:var(--hueso)}
+.bt-s svg{stroke:currentColor;fill:none;stroke-width:1.5}
+.acciones{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+
+/* Cuenta regresiva */
+.cuenta{background:var(--marino);color:var(--hueso);text-align:center}
+.cuenta .et{color:var(--oro-cl)}
+.cuenta h2{color:var(--hueso);margin-top:10px}
+[data-cuenta]{margin:30px 0 0;gap:0}
+.cu{min-width:66px}
+.cu-n{font-family:var(--serif);font-weight:400;font-size:clamp(32px,9vw,42px);color:var(--oro-cl)}
+.cu-t{font-size:9px;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(250,248,243,.6);margin-top:7px}
+.cu-sep{width:1px;height:24px;background:rgba(201,162,39,.3);margin-top:8px}
+
+/* Doctorantes */
+.tesis{background:var(--blanco)}
+.doc{border:1px solid var(--linea);border-top:3px solid var(--oro);padding:26px 22px;margin-top:18px}
+.doc .grado{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro-os)}
+.doc .quien{font-family:var(--serif);font-weight:500;font-size:clamp(21px,5.6vw,25px);
+  line-height:1.2;margin-top:8px}
+.doc .rot{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--suave);
+  margin-top:20px}
+.doc .proyecto{font-family:var(--serif);font-style:italic;font-size:16.5px;line-height:1.5;
+  margin-top:8px;color:var(--marino-cl)}
+
+/* Programa */
+.programa .linea-t{margin-top:30px;position:relative;padding-left:22px}
+.programa .linea-t::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;
+  background:var(--linea)}
+.paso{position:relative;padding:0 0 26px}
+.paso:last-child{padding-bottom:0}
+.paso::before{content:"";position:absolute;left:-21px;top:5px;width:11px;height:11px;
+  background:var(--hueso);border:1px solid var(--oro);transform:rotate(45deg)}
+.paso.clave::before{background:var(--oro)}
+.paso .hora{font-size:10.5px;letter-spacing:.18em;color:var(--oro-os);font-weight:500}
+.paso .que{font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.26;margin-top:5px}
+.paso .det{font-size:13.5px;color:var(--suave);margin-top:5px}
+
+/* Madrinas */
+.madrinas{background:var(--marino);color:var(--hueso);text-align:center}
+.madrinas .et{color:var(--oro-cl)}
+.madrinas h2{color:var(--hueso);margin-top:10px}
+.mad{margin-top:30px}
+.mad+.mad{margin-top:26px;padding-top:26px;border-top:1px solid rgba(201,162,39,.22)}
+.mad b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(21px,5.6vw,25px);
+  line-height:1.24}
+.mad span{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--oro-cl);margin-top:9px}
+
+/* Vestimenta */
+.vestir{background:var(--blanco);text-align:center}
+.vestir .grande{font-family:var(--serif);font-weight:400;font-size:clamp(30px,8.4vw,40px);
+  margin-top:14px;line-height:1.12}
+.vestir p{color:var(--suave);margin-top:14px;max-width:32ch;margin-inline:auto;font-size:14.5px}
+
+/* Confirmación */
+.rsvp .centro p{color:var(--suave);margin-top:10px}
+[data-rsvp]{margin-top:30px}
+.campo-l>span{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro-os)}
+.linea-in{background:var(--blanco);border:1px solid var(--linea);border-radius:0;
+  padding:14px 15px;font-size:16px;color:var(--tinta);transition:border-color .3s}
+.linea-in:focus{border-color:var(--oro)}
+.elige b{background:var(--blanco);border:1px solid var(--linea);border-radius:0;
+  font-size:13px;min-height:48px;transition:all .35s}
+.elige input:checked+b{background:var(--marino);color:var(--hueso);border-color:var(--marino)}
+.elige input:focus-visible+b{outline:2px solid var(--oro);outline-offset:2px}
+.paso-lug button{background:var(--blanco);border:1px solid var(--linea);border-radius:0;color:var(--marino)}
+.paso-lug button:hover{background:var(--marino);color:var(--hueso);border-color:var(--marino)}
+.paso-lug output{font-family:var(--serif);font-weight:400;font-size:32px}
+.paso-lug small{font-size:12.5px;color:var(--suave)}
+.rsvp-form button[type=submit]{margin-top:12px;width:100%}
+.rsvp-nota{font-size:12.5px;color:var(--suave);text-align:center}
+.rg-sello{background:var(--marino)}
+.rg-t{font-family:var(--serif);font-weight:400;font-size:29px}
+.rg-p{color:var(--suave);margin-top:6px}
+
+/* Cierre */
+.cierre{background:var(--marino);color:var(--hueso);text-align:center;padding-bottom:52px}
+.cierre .et{color:var(--oro-cl)}
+.cierre .titulo{font-size:clamp(30px,8.4vw,42px);margin-top:14px}
+.cierre .regla{margin-top:22px}
+.cierre .regla i{background:var(--oro-cl);opacity:.45}
+.cierre .regla b{background:var(--oro-cl)}
+.cierre p{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;
+  color:rgba(250,248,243,.6);margin-top:20px}
+.cierre .firma-savey{margin-top:62px;color:rgba(250,248,243,.7)}
+#flota{height:46px;padding:0 24px;border-radius:0;background:var(--oro);color:var(--marino);
+  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+
+/* Música. Abajo a la izquierda, para no estorbar al botón de confirmar.
+   Si no hay archivo de audio el botón se esconde solo. */
+#musica{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--oro);background:var(--marino);
+  display:grid;place-items:center;cursor:pointer;transition:opacity .6s}
+#musica[hidden]{display:none}
+body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
+#musica:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+.ondas{display:flex;align-items:flex-end;gap:3px;height:15px}
+.ondas i{width:2.5px;height:5px;background:var(--oro-cl);transition:height .3s}
+#musica[aria-pressed="true"] .ondas i{animation:onda .9s ease-in-out infinite}
+#musica[aria-pressed="true"] .ondas i:nth-child(2){animation-delay:.18s}
+#musica[aria-pressed="true"] .ondas i:nth-child(3){animation-delay:.36s}
+@keyframes onda{0%,100%{height:5px}50%{height:15px}}
+@media (prefers-reduced-motion:reduce){.ondas i{animation:none!important}}
+</style>
+</head>
+<body class="cargando">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+</svg>
+
+<div id="sobre">
+  <div class="sobre-c">
+    <div class="pre-et">Tienes una invitación</div>
+    <button class="abrir" id="abrir" type="button">
+      <span class="pre-nombre">Foro Doctoral</span>
+      <span class="pre-sub">«Dra. Eloisa Iris Arreola Cruz»</span>
+      <span class="pre-fecha">09 · 01 · 2027</span>
+      <span class="regla" aria-hidden="true"><i></i><b></b><i></i></span>
+      <span class="rotulo">Abrir la invitación</span>
+    </button>
+  </div>
+</div>
+
+<div id="carga" aria-hidden="true">
+  <div class="carga-c">
+    <div class="barra"><i></i></div>
+    <span>Foro Doctoral</span>
+  </div>
+</div>
+
+<header class="portada" data-portada>
+  <div class="env">
+    <div class="et" data-h style="--h:0">Centro Universitario y de Estudios<br>Profesionales Anáhuac N.R.</div>
+    <h1 class="titulo" data-h style="--h:1">Foro Doctoral</h1>
+    <div class="dedica" data-h style="--h:2">«Dra. Eloisa Iris Arreola Cruz»</div>
+    <div class="programa-de" data-h style="--h:3">Doctorado en Educación</div>
+    <div class="regla" data-h style="--h:4" aria-hidden="true"><i></i><b></b><i></i></div>
+    <div class="fecha-grande" data-h style="--h:5">
+      <b>Sábado 9 de enero de 2027</b><span>9:00 a. m.</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="valores">
+  <div class="env">
+    <p data-a="sube">Un encuentro académico y de diálogo profesional.</p>
+    <div class="pilares" data-grupo="60">
+      <span data-a="sube">Profesionalismo</span><span data-a="sube">Liderazgo</span>
+      <span data-a="sube">Innovación</span><span data-a="sube">Investigación</span>
+    </div>
+  </div>
+</section>
+
+<section id="detalles">
+  <div class="env">
+    <div class="et" data-a="sube">Dónde y cuándo</div>
+    <h2 data-a="sube" style="margin-top:10px">Auditorio de la<br>Universidad Anáhuac</h2>
+    <div class="datos" data-grupo="80">
+      <div class="dato" data-a="sube"><div class="k">Día</div>
+        <div><b>Sábado 9 de enero</b><span>2027</span></div></div>
+      <div class="dato" data-a="sube"><div class="k">Hora</div>
+        <div><b>9:00 a. m.</b><span>La recepción abre a esa hora; el foro inicia a las 9:30</span></div></div>
+      <div class="dato" data-a="sube"><div class="k">Sede</div>
+        <div><b>Universidad Anáhuac</b><span>Calle Bella Vista, Mz. 019, Vista Hermosa<br>54414 Ciudad Nicolás Romero, Méx.</span></div></div>
+    </div>
+    <div class="acciones">
+      <a class="bt-s" href="https://www.google.com/maps/search/?api=1&amp;query=Universidad%20An%C3%A1huac%2C%20Calle%20Bella%20Vista%2C%20Vista%20Hermosa%2C%2054414%20Ciudad%20Nicol%C3%A1s%20Romero%2C%20M%C3%A9x." target="_blank" rel="noopener" data-a="sube"><svg><use href="#pin"/></svg>Cómo llegar</a>
+      <a class="bt-s" data-calendario data-a="sube" style="--d:80ms"><svg><use href="#cal"/></svg>Agendar</a>
+    </div>
+  </div>
+</section>
+
+<section class="cuenta">
+  <div class="env">
+    <div class="et" data-a="sube">Cuenta regresiva</div>
+    <h2 data-a="sube">Falta poco</h2>
+    <div data-cuenta data-a="sube" style="--d:140ms"></div>
+  </div>
+</section>
+
+<!-- Doctorantes · los proyectos vienen de los carteles que mandó Iris -->
+<section class="tesis">
+  <div class="env">
+    <div class="et" data-a="sube">Quiénes presentan</div>
+    <h2 data-a="sube" style="margin-top:10px">Los doctorantes</h2>
+    <div data-grupo="110">
+      <div class="doc" data-a="sube">
+        <div class="grado">Para obtener el grado de Doctor en Educación</div>
+        <div class="quien">Mtro. José Guadalupe<br>Sánchez Calderón</div>
+        <div class="rot">Propuesta de intervención educativa</div>
+        <p class="proyecto">La simulación clínica como estrategia para potenciar el juicio clínico en alumnos de sexto semestre de la licenciatura en Enfermería.</p>
+      </div>
+      <div class="doc" data-a="sube">
+        <div class="grado">Para obtener el grado de Doctora en Educación</div>
+        <div class="quien">Mtra. Rosalinda<br>Jiménez Castro</div>
+        <div class="rot">Propuesta de intervención educativa</div>
+        <p class="proyecto">El uso del dispositivo móvil (celular) en clase para favorecer el desarrollo del pensamiento crítico en estudiantes de tercer grado de educación secundaria.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Programa · tal como lo mandó Iris, solo con acentos corregidos -->
+<section class="programa" id="programa">
+  <div class="env">
+    <div class="et" data-a="sube">Actividades del evento</div>
+    <h2 data-a="sube" style="margin-top:10px">El programa,<br>paso a paso</h2>
+    <div class="linea-t" data-grupo="70">
+      <div class="paso" data-a="sube"><div class="hora">9:00 a. m.</div>
+        <div class="que">Recepción y bienvenida</div>
+        <div class="det">Tomar lugares. Se recibe a autoridades, ponentes, doctorantes, familiares e invitados. Música de fondo suave.</div></div>
+      <div class="paso clave" data-a="sube"><div class="hora">9:30 a. m.</div>
+        <div class="que">Inicio del Foro Doctoral</div>
+        <div class="det">Bienvenida oficial y presentación del presídium. Mensaje de inauguración a cargo del doctorante José Guadalupe Sánchez Calderón.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">9:35 a. m.</div>
+        <div class="que">1.ª participación</div>
+        <div class="det">Mtra. Rosalinda Jiménez Castro. Quince minutos de presentación y preguntas de los sinodales.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">10:00 a. m.</div>
+        <div class="que">2.ª participación</div>
+        <div class="det">Mtro. José Guadalupe Sánchez Calderón. Quince minutos de presentación y preguntas de los sinodales.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">10:30 a. m.</div>
+        <div class="que">Palabras para los graduados</div>
+        <div class="det">Dra. Iris Arreola, catedrática titular del Seminario de Investigación.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">10:35 a. m.</div>
+        <div class="que">Himno al Estado de México</div>
+        <div class="det">Todos se colocan de pie.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">10:45 a. m.</div>
+        <div class="que">Deliberación</div>
+        <div class="det">Traslado al auditorio contiguo para la continuidad del protocolo de ceremonia de graduación.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">11:00 a. m.</div>
+        <div class="que">Mensaje de la generación</div>
+        <div class="det">A cargo de la doctorante Rosalinda Jiménez Castro.</div></div>
+      <div class="paso clave" data-a="sube"><div class="hora">11:10 a. m.</div>
+        <div class="que">Toma de protesta</div>
+        <div class="det">A cargo del rector, Dr. Mauricio Rawath Rubio. Momento solemne, con los doctorantes al frente.</div></div>
+      <div class="paso" data-a="sube"><div class="hora">11:20 a. m.</div>
+        <div class="que">Palabras de la madrina</div>
+        <div class="det">Dra. Angélica Jiménez Castro, madrina de la generación.</div></div>
+      <div class="paso clave" data-a="sube"><div class="hora">11:30 a. m.</div>
+        <div class="que">Brindis, ambigú y pastel</div>
+        <div class="det">Brindis en honor a los graduados y foto oficial con autoridades, doctorantes y familias. Dirigirá unas palabras la Mtra. Mercedes Contreras Arroyo, madrina del Dr. José Sánchez.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="madrinas">
+  <div class="env">
+    <div class="et" data-a="sube">Padrinos</div>
+    <h2 data-a="sube">Las madrinas</h2>
+    <div class="mad" data-a="sube"><b>Dra. Angélica Jiménez Castro</b><span>Madrina de la generación</span></div>
+    <div class="mad" data-a="sube"><b>Mtra. Mercedes Contreras Arroyo</b><span>Madrina del Dr. José Sánchez</span></div>
+  </div>
+</section>
+
+<section class="vestir">
+  <div class="env">
+    <div class="et" data-a="sube">Código de vestimenta</div>
+    <div class="grande" data-a="sube">Formal ejecutiva</div>
+    <p data-a="sube">Es una ceremonia de graduación con presídium y toma de protesta. Te pedimos venir en ese tono.</p>
+    <div class="regla" data-a="sube" style="margin-top:28px" aria-hidden="true"><i></i><b></b><i></i></div>
+  </div>
+</section>
+
+<section class="rsvp" id="confirmar">
+  <div class="env">
+    <div class="centro" data-a="sube">
+      <div class="et">Confirmación</div>
+      <h2 style="margin-top:10px">¿Nos acompañas?</h2>
+      <p>El auditorio tiene lugares contados, por eso te pedimos confirmar.</p>
+    </div>
+    <div data-rsvp data-a="sube"></div>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="env">
+    <div class="et" data-a="sube">Te esperamos</div>
+    <div class="titulo" data-a="sube">Foro Doctoral</div>
+    <div class="regla" data-a="sube" aria-hidden="true"><i></i><b></b><i></i></div>
+    <p data-a="sube">09 · 01 · 2027 · 9:00 a. m.</p>
+    <a class="firma-savey" href="https://saveystudio.com" target="_blank" rel="noopener"><img src="/favicon-32.png?v=3" alt="">Hecho por Savey</a>
+  </div>
+</section>
+
+</main>
+
+<a id="flota" class="bt-p" href="#confirmar">Confirmar</a>
+
+<button id="musica" type="button" aria-pressed="false" aria-label="Poner la música" hidden>
+  <span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+<!-- preload="metadata": basta para saber si el archivo existe. Con "none"
+     el navegador no lo toca y el botón nunca aparecería. -->
+<audio id="pista" src="musica/foro.mp3" loop preload="metadata"></audio>
+
+<script>
+window.XV = {
+  slug:'934mn', evento:'Foro Doctoral Dra. Eloisa Iris Arreola Cruz', nombre:'los doctorantes',
+  fechaISO:'2027-01-09T09:00:00-06:00',
+  lugar:'Universidad Anáhuac, Calle Bella Vista Mz. 019, Vista Hermosa, 54414 Ciudad Nicolás Romero, Méx.',
+  fechaLimite:'2 de enero',
+  graciasSi:'Gracias por confirmar', graciasSiTexto:'Sábado 9 de enero, 9:00 a. m., en el Auditorio de la Universidad Anáhuac.',
+  graciasNo:'Gracias por avisarnos.',
+  etiquetaMensaje:'¿Un mensaje para los doctorantes? (opcional)',
+  /* Número de Savey, de respaldo si la hoja no contesta.
+     Cámbialo por el de Iris cuando lo tengas. */
+  wa:'5215618906790',
+  /* Mismo Apps Script multi-evento que usan vtmus, 226zf y mlzqx */
+  endpoint:'https://script.google.com/macros/s/AKfycbwuA6DURMrOr88FTyivGhaFiNyTLpX7uh5Ad1fgFK8H0cNb0WDXbmQDEsqNAgLG7bxO/exec',
+  /* Paquete Plata: una sola liga para los 49 invitados, sin pases. */
+  maxSinPase:5
+};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="../motor/savey.js?v=4" defer></script>
+<script>
+/* Apertura y música. El toque en "Abrir la invitación" quita la pantalla y,
+   por ser un gesto real, es lo único que convence al navegador de dejar
+   sonar el audio. El botón de música solo aparece si el archivo existe. */
+(function(){
+  var sobre=document.getElementById('sobre'), abrir=document.getElementById('abrir'),
+      bt=document.getElementById('musica'), a=document.getElementById('pista');
+  if(a){
+    a.volume=.5;
+    a.addEventListener('loadedmetadata',function(){ if(bt) bt.hidden=false });
+    a.addEventListener('error',function(){ if(bt) bt.hidden=true });
+    var pinta=function(){
+      if(!bt) return;
+      var suena=!a.paused;
+      bt.setAttribute('aria-pressed', suena?'true':'false');
+      bt.setAttribute('aria-label', suena?'Silenciar la música':'Poner la música');
+    };
+    a.addEventListener('play',pinta);
+    a.addEventListener('pause',pinta);
+    if(bt) bt.addEventListener('click',function(){
+      if(a.paused) a.play().catch(function(){}); else a.pause();
+    });
+  }
+
+  if(!sobre||!abrir) return;
+  document.body.classList.add('con-sobre');
+  abrir.addEventListener('click',function(){
+    sobre.classList.add('fuera');
+    document.body.classList.remove('con-sobre');
+    if(a) a.play().catch(function(){});
+    setTimeout(function(){ if(sobre.parentNode) sobre.parentNode.removeChild(sobre) }, 950);
+  });
+})();
+</script>
+</body>
+</html>
