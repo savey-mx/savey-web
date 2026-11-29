@@ -8,6 +8,7 @@ i/934mn/
   index.html        la invitación
   lista/index.html  el panel de confirmaciones
   musica/           aquí va la pista (todavía vacía)
+  arte/             el escudo recortado
 ```
 
 ## Las dos ligas
@@ -92,11 +93,13 @@ wa:'5215618906790',   /* cámbialo por el de Iris */
 No venía en el cuestionario. Puse **2 de enero**, una semana antes. Se cambia
 en `fechaLimite` de `index.html`.
 
-### 5. El escudo de la Anáhuac, si lo quieren
+### 5. ~~El escudo~~ · ya quedó
 
-No lo puse. Lo único que tengo son los carteles en JPEG, con fondo azul, y
-recortarlo de ahí se vería sucio. Si Iris te pasa el logo en PNG con fondo
-transparente, lo coloco en la portada.
+Iris mandó el arte con el escudo y ya está puesto, en la portada y en la
+pantalla de apertura. Lo recorté con transparencia a partir de ese archivo:
+como el fondo y los huecos del escudo son muy oscuros y su tinta es clara,
+saqué el canal alfa por luminancia. Va sobre marino, así que se ve igual que
+en el original. Está en `arte/anahuac.webp`.
 
 ## Decisiones que tomé
 
@@ -113,6 +116,14 @@ Mtra. Mercedes Contreras Arroyo dirige unas palabras. Por eso aparece.
 lo que pediste. Los títulos están transcritos tal cual de los carteles, y va
 primero Rosalinda, igual que en la galería y que en el programa, donde ella
 tiene la 1.ª participación.
+
+**El nombre de la Dra. Iris sale solo en la portada de adentro**, debajo de
+«Foro Doctoral». En la pantalla de apertura, la del botón, no aparece: ahí van
+el escudo, «Invitación académica», el título, el doctorado y la fecha.
+
+**El escudo ya trae el nombre del Centro Universitario**, por eso en la
+portada no se repite en texto. En su lugar va «Invitación académica», que es
+la frase que ellos mismos usan en su arte.
 
 **Marqué tres momentos del programa con rombo dorado sólido:** el inicio del
 foro, la toma de protesta y el brindis. Son los que cambian de tono.
