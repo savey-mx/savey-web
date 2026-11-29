@@ -156,6 +156,21 @@ body.abierto .carga-c{opacity:0;transition:opacity .5s}
 .doc .proyecto{font-family:var(--serif);font-style:italic;font-size:16.5px;line-height:1.5;
   margin-top:8px;color:var(--marino-cl)}
 
+/* Galería. Arranca escondida y cada foto se muestra sola al cargar: así,
+   mientras no haya archivos, la sección no existe para el invitado en vez
+   de verse como un hueco roto. */
+.galeria{background:var(--hueso)}
+.galeria[hidden],.grupo[hidden],.marcos figure[hidden]{display:none}
+.grupo+.grupo{margin-top:34px}
+.grupo .de-quien{font-family:var(--serif);font-weight:500;font-size:19px;
+  padding-bottom:10px;border-bottom:1px solid var(--linea);margin-bottom:14px}
+.marcos{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.marcos figure{margin:0;cursor:pointer;overflow:hidden}
+.marcos img{width:100%;aspect-ratio:1;object-fit:cover;display:block;
+  transition:transform .7s var(--rev-ease)}
+.marcos figure:hover img{transform:scale(1.03)}
+.galeria .pie{font-size:13px;color:var(--suave);margin-top:22px;text-align:center}
+
 /* Programa */
 .programa .linea-t{margin-top:30px;position:relative;padding-left:22px}
 .programa .linea-t::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;
@@ -323,18 +338,49 @@ body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
     <h2 data-a="sube" style="margin-top:10px">Los doctorantes</h2>
     <div data-grupo="110">
       <div class="doc" data-a="sube">
-        <div class="grado">Para obtener el grado de Doctor en Educación</div>
-        <div class="quien">Mtro. José Guadalupe<br>Sánchez Calderón</div>
-        <div class="rot">Propuesta de intervención educativa</div>
-        <p class="proyecto">La simulación clínica como estrategia para potenciar el juicio clínico en alumnos de sexto semestre de la licenciatura en Enfermería.</p>
-      </div>
-      <div class="doc" data-a="sube">
         <div class="grado">Para obtener el grado de Doctora en Educación</div>
         <div class="quien">Mtra. Rosalinda<br>Jiménez Castro</div>
         <div class="rot">Propuesta de intervención educativa</div>
         <p class="proyecto">El uso del dispositivo móvil (celular) en clase para favorecer el desarrollo del pensamiento crítico en estudiantes de tercer grado de educación secundaria.</p>
       </div>
+      <div class="doc" data-a="sube">
+        <div class="grado">Para obtener el grado de Doctor en Educación</div>
+        <div class="quien">Mtro. José Guadalupe<br>Sánchez Calderón</div>
+        <div class="rot">Propuesta de intervención educativa</div>
+        <p class="proyecto">La simulación clínica como estrategia para potenciar el juicio clínico en alumnos de sexto semestre de la licenciatura en Enfermería.</p>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- Galería · las fotos van en fotos/ con estos nombres exactos. Cada una
+     que falte se oculta sola, y si no hay ninguna la sección no aparece. -->
+<section class="galeria" id="galeria" hidden>
+  <div class="env">
+    <div class="et centro" data-a="sube" style="display:block">Galería</div>
+    <h2 class="centro" data-a="sube" style="margin-top:10px">El camino de<br>cada uno</h2>
+
+    <div class="grupo" hidden>
+      <div class="de-quien">Mtra. Rosalinda Jiménez Castro</div>
+      <div class="marcos">
+        <figure hidden data-ampliar><img src="fotos/rosalinda-1.webp" alt="Rosalinda Jiménez Castro"></figure>
+        <figure hidden data-ampliar><img src="fotos/rosalinda-2.webp" alt="Rosalinda Jiménez Castro"></figure>
+        <figure hidden data-ampliar><img src="fotos/rosalinda-3.webp" alt="Rosalinda Jiménez Castro"></figure>
+        <figure hidden data-ampliar><img src="fotos/rosalinda-4.webp" alt="Rosalinda Jiménez Castro"></figure>
+      </div>
+    </div>
+
+    <div class="grupo" hidden>
+      <div class="de-quien">Mtro. José Guadalupe Sánchez Calderón</div>
+      <div class="marcos">
+        <figure hidden data-ampliar><img src="fotos/jose-1.webp" alt="José Guadalupe Sánchez Calderón"></figure>
+        <figure hidden data-ampliar><img src="fotos/jose-2.webp" alt="José Guadalupe Sánchez Calderón"></figure>
+        <figure hidden data-ampliar><img src="fotos/jose-3.webp" alt="José Guadalupe Sánchez Calderón"></figure>
+        <figure hidden data-ampliar><img src="fotos/jose-4.webp" alt="José Guadalupe Sánchez Calderón"></figure>
+      </div>
+    </div>
+
+    <p class="pie" data-a="sube">Toca cualquiera para verla en grande.</p>
   </div>
 </section>
 
@@ -346,22 +392,21 @@ body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
     <div class="linea-t" data-grupo="70">
       <div class="paso" data-a="sube"><div class="hora">9:00 a. m.</div>
         <div class="que">Recepción y bienvenida</div>
-        <div class="det">Tomar lugares. Se recibe a autoridades, ponentes, doctorantes, familiares e invitados. Música de fondo suave.</div></div>
+        <div class="det">Tomar lugares. Se recibe a autoridades, ponentes, doctorantes, familiares e invitados.</div></div>
       <div class="paso clave" data-a="sube"><div class="hora">9:30 a. m.</div>
         <div class="que">Inicio del Foro Doctoral</div>
         <div class="det">Bienvenida oficial y presentación del presídium. Mensaje de inauguración a cargo del doctorante José Guadalupe Sánchez Calderón.</div></div>
       <div class="paso" data-a="sube"><div class="hora">9:35 a. m.</div>
         <div class="que">1.ª participación</div>
-        <div class="det">Mtra. Rosalinda Jiménez Castro. Quince minutos de presentación y preguntas de los sinodales.</div></div>
+        <div class="det">Mtra. Rosalinda Jiménez Castro.</div></div>
       <div class="paso" data-a="sube"><div class="hora">10:00 a. m.</div>
         <div class="que">2.ª participación</div>
-        <div class="det">Mtro. José Guadalupe Sánchez Calderón. Quince minutos de presentación y preguntas de los sinodales.</div></div>
+        <div class="det">Mtro. José Guadalupe Sánchez Calderón.</div></div>
       <div class="paso" data-a="sube"><div class="hora">10:30 a. m.</div>
         <div class="que">Palabras para los graduados</div>
         <div class="det">Dra. Iris Arreola, catedrática titular del Seminario de Investigación.</div></div>
       <div class="paso" data-a="sube"><div class="hora">10:35 a. m.</div>
-        <div class="que">Himno al Estado de México</div>
-        <div class="det">Todos se colocan de pie.</div></div>
+        <div class="que">Himno al Estado de México</div></div>
       <div class="paso" data-a="sube"><div class="hora">10:45 a. m.</div>
         <div class="que">Deliberación</div>
         <div class="det">Traslado al auditorio contiguo para la continuidad del protocolo de ceremonia de graduación.</div></div>
@@ -404,7 +449,6 @@ body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
     <div class="centro" data-a="sube">
       <div class="et">Confirmación</div>
       <h2 style="margin-top:10px">¿Nos acompañas?</h2>
-      <p>El auditorio tiene lugares contados, por eso te pedimos confirmar.</p>
     </div>
     <div data-rsvp data-a="sube"></div>
   </div>
@@ -476,6 +520,20 @@ window.XV = {
       if(a.paused) a.play().catch(function(){}); else a.pause();
     });
   }
+
+  /* Galería: cada foto que sí carga destapa su marco, su grupo y la sección.
+     Las que falten se quedan ocultas sin dejar hueco. No llevan loading
+     lazy a propósito: dentro de un display:none nunca se cargarían. */
+  var gal=document.getElementById('galeria');
+  if(gal) Array.prototype.forEach.call(gal.querySelectorAll('.marcos img'),function(im){
+    var ok=function(){
+      if(!im.naturalWidth) return;
+      im.parentNode.hidden=false;
+      im.closest('.grupo').hidden=false;
+      gal.hidden=false;
+    };
+    if(im.complete) ok(); else im.addEventListener('load',ok);
+  });
 
   if(!sobre||!abrir) return;
   document.body.classList.add('con-sobre');

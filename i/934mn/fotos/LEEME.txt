@@ -1,0 +1,10 @@
+Aquí van las fotos, con estos nombres exactos:
+
+  rosalinda-1.webp  rosalinda-2.webp  rosalinda-3.webp  rosalinda-4.webp
+  jose-1.webp       jose-2.webp       jose-3.webp       jose-4.webp
+
+No tienen que estar las ocho. Cada una que falte se oculta sola, y si no
+hay ninguna la sección de galería no aparece en la invitación.
+
+Mejor mándaselas a Claude en original y él las procesa al tamaño y
+formato correctos.

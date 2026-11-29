@@ -8,6 +8,7 @@ i/934mn/
   index.html        la invitación
   lista/index.html  el panel de confirmaciones
   musica/           aquí va la pista (todavía vacía)
+  fotos/            aquí van las fotos (todavía vacía)
 ```
 
 ## Las dos ligas
@@ -60,9 +61,17 @@ opción de un instrumental con licencia si prefieres curarte en salud.
 
 ### 2. Las fotos
 
-En el cuestionario decía «Las mando después». La invitación está diseñada sin
-fotos y se sostiene bien así, con la paleta y la tipografía cargando el peso.
-Cuando lleguen te armo una galería.
+El espacio ya está armado, con un grupo para cada doctorante: **primero
+Rosalinda y luego José**, como pediste. Los nombres de archivo van en
+`fotos/LEEME.txt`.
+
+Funciona como el botón de música: **cada foto que falte se oculta sola, y
+mientras no haya ninguna la sección entera no aparece.** Así el invitado nunca
+ve marcos vacíos ni una galería a medias, aunque ya tengan la liga.
+
+No tienen que ser cuatro por persona; pueden ser dos y tres, o las que sean.
+Mándamelas en original y las proceso al tamaño correcto, como hicimos con las
+del Blessingway.
 
 ### 3. El WhatsApp de Iris
 
@@ -96,7 +105,9 @@ cortaba en «Música y convivencia»; en el cartel seguía la línea de que la
 Mtra. Mercedes Contreras Arroyo dirige unas palabras. Por eso aparece.
 
 **Agregué una sección de doctorantes** con los dos proyectos de tesis, que es
-lo que pediste. Los títulos están transcritos tal cual de los carteles.
+lo que pediste. Los títulos están transcritos tal cual de los carteles, y va
+primero Rosalinda, igual que en la galería y que en el programa, donde ella
+tiene la 1.ª participación.
 
 **Marqué tres momentos del programa con rombo dorado sólido:** el inicio del
 foro, la toma de protesta y el brindis. Son los que cambian de tono.
