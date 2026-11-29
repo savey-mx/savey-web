@@ -8,7 +8,6 @@ i/934mn/
   index.html        la invitación
   lista/index.html  el panel de confirmaciones
   musica/           aquí va la pista (todavía vacía)
-  fotos/            aquí van las fotos (todavía vacía)
 ```
 
 ## Las dos ligas
@@ -59,19 +58,25 @@ Lo de siempre con las canciones comerciales: la grabación es de Queen. Para
 una página privada de 49 invitados el riesgo es mínimo, pero ahí está la
 opción de un instrumental con licencia si prefieres curarte en salud.
 
-### 2. Las fotos
+### 2. El álbum compartido · un paso en Cloudflare
 
-El espacio ya está armado, con un grupo para cada doctorante: **primero
-Rosalinda y luego José**, como pediste. Los nombres de archivo van en
-`fotos/LEEME.txt`.
+Ya di de alta `934mn` en `album/index.html`, con el marino y el dorado. Falta
+**agregarlo a la variable `EVENTOS` del Worker**, o las fotos no van a subir.
 
-Funciona como el botón de música: **cada foto que falte se oculta sola, y
-mientras no haya ninguna la sección entera no aparece.** Así el invitado nunca
-ve marcos vacíos ni una galería a medias, aunque ya tengan la liga.
+En `dash.cloudflare.com` → *Workers & Pages* → **savey-album** → *Settings* →
+*Variables and Secrets*. Edita `EVENTOS` y agrega `,934mn` al final. Te va a
+quedar algo así:
 
-No tienen que ser cuatro por persona; pueden ser dos y tres, o las que sean.
-Mándamelas en original y las proceso al tamaño correcto, como hicimos con las
-del Blessingway.
+```
+regina-5,tamara-xv,226zf,934mn
+```
+
+*Save and deploy*, y pruébalo abriendo `saveystudio.com/album/?e=934mn` desde
+el teléfono. Si sube una foto, quedó.
+
+**Ojo con el paquete.** El álbum compartido es de **Oro**; Iris contrató
+**Plata**. Lo dejé armado porque me lo pediste, pero decide si va como cortesía
+o si le cobras la diferencia, para que tu lista de paquetes siga siendo cierta.
 
 ### 3. El WhatsApp de Iris
 

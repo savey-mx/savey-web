@@ -156,20 +156,16 @@ body.abierto .carga-c{opacity:0;transition:opacity .5s}
 .doc .proyecto{font-family:var(--serif);font-style:italic;font-size:16.5px;line-height:1.5;
   margin-top:8px;color:var(--marino-cl)}
 
-/* Galería. Arranca escondida y cada foto se muestra sola al cargar: así,
-   mientras no haya archivos, la sección no existe para el invitado en vez
-   de verse como un hueco roto. */
-.galeria{background:var(--hueso)}
-.galeria[hidden],.grupo[hidden],.marcos figure[hidden]{display:none}
-.grupo+.grupo{margin-top:34px}
-.grupo .de-quien{font-family:var(--serif);font-weight:500;font-size:19px;
-  padding-bottom:10px;border-bottom:1px solid var(--linea);margin-bottom:14px}
-.marcos{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.marcos figure{margin:0;cursor:pointer;overflow:hidden}
-.marcos img{width:100%;aspect-ratio:1;object-fit:cover;display:block;
-  transition:transform .7s var(--rev-ease)}
-.marcos figure:hover img{transform:scale(1.03)}
-.galeria .pie{font-size:13px;color:var(--suave);margin-top:22px;text-align:center}
+/* Álbum compartido */
+.album{background:var(--marino);color:var(--hueso);text-align:center}
+.album .et{color:var(--oro-cl)}
+.album h2{color:var(--hueso);margin-top:10px}
+.album p{color:rgba(250,248,243,.78);margin-top:16px;max-width:32ch;margin-inline:auto;
+  font-size:14.5px}
+.album .bt-p{background:var(--oro);color:var(--marino);margin-top:28px;font-weight:600}
+.album .bt-p:hover{background:var(--oro-cl)}
+.album .bt-p svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.7;
+  margin-right:9px}
 
 /* Programa */
 .programa .linea-t{margin-top:30px;position:relative;padding-left:22px}
@@ -257,6 +253,7 @@ body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></symbol>
   <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="camara" viewBox="0 0 24 24"><path d="M3 6.5h4L8.4 4h7.2L17 6.5h4v13H3v-13z"/><circle cx="12" cy="13" r="4.2"/></symbol>
 </svg>
 
 <div id="sobre">
@@ -353,34 +350,15 @@ body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
   </div>
 </section>
 
-<!-- Galería · las fotos van en fotos/ con estos nombres exactos. Cada una
-     que falte se oculta sola, y si no hay ninguna la sección no aparece. -->
-<section class="galeria" id="galeria" hidden>
+<!-- Álbum compartido · requiere que 934mn esté en la variable EVENTOS del
+     Worker en Cloudflare, además de en album/index.html -->
+<section class="album">
   <div class="env">
-    <div class="et centro" data-a="sube" style="display:block">Galería</div>
-    <h2 class="centro" data-a="sube" style="margin-top:10px">El camino de<br>cada uno</h2>
-
-    <div class="grupo" hidden>
-      <div class="de-quien">Mtra. Rosalinda Jiménez Castro</div>
-      <div class="marcos">
-        <figure hidden data-ampliar><img src="fotos/rosalinda-1.webp" alt="Rosalinda Jiménez Castro"></figure>
-        <figure hidden data-ampliar><img src="fotos/rosalinda-2.webp" alt="Rosalinda Jiménez Castro"></figure>
-        <figure hidden data-ampliar><img src="fotos/rosalinda-3.webp" alt="Rosalinda Jiménez Castro"></figure>
-        <figure hidden data-ampliar><img src="fotos/rosalinda-4.webp" alt="Rosalinda Jiménez Castro"></figure>
-      </div>
-    </div>
-
-    <div class="grupo" hidden>
-      <div class="de-quien">Mtro. José Guadalupe Sánchez Calderón</div>
-      <div class="marcos">
-        <figure hidden data-ampliar><img src="fotos/jose-1.webp" alt="José Guadalupe Sánchez Calderón"></figure>
-        <figure hidden data-ampliar><img src="fotos/jose-2.webp" alt="José Guadalupe Sánchez Calderón"></figure>
-        <figure hidden data-ampliar><img src="fotos/jose-3.webp" alt="José Guadalupe Sánchez Calderón"></figure>
-        <figure hidden data-ampliar><img src="fotos/jose-4.webp" alt="José Guadalupe Sánchez Calderón"></figure>
-      </div>
-    </div>
-
-    <p class="pie" data-a="sube">Toca cualquiera para verla en grande.</p>
+    <div class="et" data-a="sube">Álbum compartido</div>
+    <h2 data-a="sube">Las fotos<br>de todos</h2>
+    <p data-a="sube">Lo que tomes ese día cae en un mismo álbum y lo vemos todos. No hace falta descargar nada ni crear una cuenta.</p>
+    <a class="bt-p" href="/album/?e=934mn" target="_blank" rel="noopener" data-a="sube">
+      <svg aria-hidden="true"><use href="#camara"/></svg>Abrir el álbum</a>
   </div>
 </section>
 
@@ -520,20 +498,6 @@ window.XV = {
       if(a.paused) a.play().catch(function(){}); else a.pause();
     });
   }
-
-  /* Galería: cada foto que sí carga destapa su marco, su grupo y la sección.
-     Las que falten se quedan ocultas sin dejar hueco. No llevan loading
-     lazy a propósito: dentro de un display:none nunca se cargarían. */
-  var gal=document.getElementById('galeria');
-  if(gal) Array.prototype.forEach.call(gal.querySelectorAll('.marcos img'),function(im){
-    var ok=function(){
-      if(!im.naturalWidth) return;
-      im.parentNode.hidden=false;
-      im.closest('.grupo').hidden=false;
-      gal.hidden=false;
-    };
-    if(im.complete) ok(); else im.addEventListener('load',ok);
-  });
 
   if(!sobre||!abrir) return;
   document.body.classList.add('con-sobre');
