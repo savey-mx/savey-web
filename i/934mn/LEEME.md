@@ -8,7 +8,7 @@ i/934mn/
   index.html        la invitación
   lista/index.html  el panel de confirmaciones
   musica/           aquí va la pista (todavía vacía)
-  arte/             el escudo recortado
+  arte/             el escudo y el laurel, recortados de su propio arte
 ```
 
 ## Las dos ligas
@@ -124,6 +124,22 @@ el escudo, «Invitación académica», el título, el doctorado y la fecha.
 **El escudo ya trae el nombre del Centro Universitario**, por eso en la
 portada no se repite en texto. En su lugar va «Invitación académica», que es
 la frase que ellos mismos usan en su arte.
+
+**La pantalla de apertura no lleva foto del campus, y fue a propósito.**
+Buscando en internet, todo lo que sale es la **Universidad Anáhuac**, la red
+nacional de universidades privadas, que es otra institución distinta al
+**Colegio Anáhuac · Centro Universitario y de Estudios Profesionales N.R.** de
+Nicolás Romero. No tengo manera de saber cuál edificio es el suyo, y poner el
+de otra escuela en su propia invitación sería peor que no poner ninguno.
+
+En su lugar le di producción con material suyo: un degradado radial que aclara
+el centro donde va el escudo, un marco de hilo dorado como el de una invitación
+impresa, y la **rama de laurel de su propio arte**, recortada y recoloreada en
+el azul claro del laurel del escudo, arriba a la derecha y girada abajo a la
+izquierda para que la composición cierre en diagonal.
+
+Si Iris te manda una foto del plantel, se la pongo de fondo en dos minutos:
+el degradado ya está armado para recibirla.
 
 **Marqué tres momentos del programa con rombo dorado sólido:** el inicio del
 foro, la toma de protesta y el brindis. Son los que cambian de tono.

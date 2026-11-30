@@ -46,13 +46,24 @@ section{padding:clamp(64px,13vw,88px) 0}
 
 /* Pantalla de apertura. Encima del #carga del motor (z-index 100): la
    invitación carga detrás y el toque es lo que deja sonar la música. */
-#sobre{position:fixed;inset:0;z-index:300;background:var(--marino);color:var(--hueso);
-  display:grid;place-items:center;padding:30px;
+#sobre{position:fixed;inset:0;z-index:300;color:var(--hueso);overflow:hidden;
+  display:grid;place-items:center;padding:34px;
+  /* El degradado radial da profundidad: aclara el centro, donde va el escudo. */
+  background:radial-gradient(125% 95% at 50% 36%, #17375F 0%, var(--marino) 46%, var(--marino-os) 100%);
   transition:opacity .9s var(--rev-ease),transform .9s var(--rev-ease)}
 html:not(.js) #sobre{display:none}
 #sobre.fuera{opacity:0;transform:scale(1.04);pointer-events:none}
 body.con-sobre{overflow:hidden}
-.sobre-c{text-align:center;max-width:380px}
+/* Marco de hilo dorado, el recurso de una invitación impresa formal. */
+#sobre::after{content:"";position:absolute;inset:16px;border:1px solid rgba(201,162,39,.3);
+  pointer-events:none}
+/* El laurel es de su propio arte: una rama arriba a la derecha y la misma
+   girada abajo a la izquierda, para que la composición cierre en diagonal. */
+.hoja{position:absolute;width:min(48vw,264px);height:auto;opacity:.26;pointer-events:none}
+.hoja.a{top:-24px;right:-30px}
+.hoja.b{bottom:-24px;left:-30px;transform:rotate(180deg)}
+@media (min-width:760px){.hoja{opacity:.2}}
+.sobre-c{text-align:center;max-width:380px;position:relative;z-index:2}
 .pre-et{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--oro-cl)}
 .abrir{display:block;margin:0 auto;padding:0;border:0;background:none;cursor:pointer;
   color:inherit;font:inherit;width:100%}
@@ -261,6 +272,8 @@ body.cargando #musica,body.con-sobre #musica{opacity:0;pointer-events:none}
 </svg>
 
 <div id="sobre">
+  <img class="hoja a" src="arte/laurel.webp" width="290" height="322" alt="" aria-hidden="true">
+  <img class="hoja b" src="arte/laurel.webp" width="290" height="322" alt="" aria-hidden="true">
   <div class="sobre-c">
     <img class="escudo" src="arte/anahuac.webp" width="371" height="440"
          alt="Escudo del Colegio Anáhuac, Centro Universitario y de Estudios Profesionales N.R.">
