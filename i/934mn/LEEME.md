@@ -8,7 +8,7 @@ i/934mn/
   index.html        la invitación
   lista/index.html  el panel de confirmaciones
   musica/           aquí va la pista (todavía vacía)
-  arte/             el escudo y el laurel, recortados de su propio arte
+  arte/             el escudo, recortado de su propio arte
 ```
 
 ## Las dos ligas
@@ -134,9 +134,15 @@ de otra escuela en su propia invitación sería peor que no poner ninguno.
 
 En su lugar le di producción con material suyo: un degradado radial que aclara
 el centro donde va el escudo, un marco de hilo dorado como el de una invitación
-impresa, y la **rama de laurel de su propio arte**, recortada y recoloreada en
-el azul claro del laurel del escudo, arriba a la derecha y girada abajo a la
-izquierda para que la composición cierre en diagonal.
+impresa, y una **rama de laurel**, el mismo motivo que rodea su escudo, arriba
+a la derecha y girada abajo a la izquierda para que la composición cierre en
+diagonal.
+
+El laurel va **dibujado en vector**, no recortado de la imagen. El primer
+intento sí lo recorté del arte, pero esa zona del JPEG casi no tenía contraste
+y al forzarlo salieron los bloques de compresión. Trazado se ve nítido a
+cualquier tamaño, pesa 2.9 KB en vez de 21 KB y el color entra por CSS, así que
+se cambia en una línea.
 
 Si Iris te manda una foto del plantel, se la pongo de fondo en dos minutos:
 el degradado ya está armado para recibirla.
