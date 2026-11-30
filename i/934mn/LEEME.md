@@ -88,10 +88,10 @@ tiene el de Savey:
 wa:'5215618906790',   /* cámbialo por el de Iris */
 ```
 
-### 4. La fecha límite para confirmar
+### 4. ~~La fecha límite~~ · ya quedó
 
-No venía en el cuestionario. Puse **2 de enero**, una semana antes. Se cambia
-en `fechaLimite` de `index.html`.
+**31 de diciembre**, como pediste. Aparece bajo el formulario de confirmación.
+Se cambia en `fechaLimite` de `index.html`.
 
 ### 5. ~~El escudo~~ · ya quedó
 
@@ -166,6 +166,13 @@ ritmo: portada, cuenta regresiva, madrinas y cierre van en marino.
 
 La pantalla de apertura va encima de la carga del motor, así que la invitación
 termina de bajar por detrás y al tocar ya está todo listo.
+
+**La transición es de telón.** El fondo de esa pantalla son dos mitades que se
+abren hacia los lados, como un portafolio. Primero sale el contenido —escudo,
+texto y marco se desvanecen en 0.4 s— y recién entonces arrancan los telones,
+para que se abran ya vacíos. El degradado está puesto a 100vw en las dos
+mitades y se traslapan 3 px, así que la costura del centro no se ve. Dura
+1.35 s en total.
 
 ## Lo que Plata no incluye
 
